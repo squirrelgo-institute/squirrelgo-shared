@@ -13,7 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: recursive
       - name: Shared scripts parse
         run: for f in *.js; do node --check "$f"; done
       - name: Tools parse
-        run: python3 -m py_compile tools/strokecheck/strokecheck.py tools/strokegen/strokegen.py && bash -n tools/sync-shared.sh
+        run: python3 -m py_compile tools/strokecheck/strokecheck.py tools/strokegen/strokegen.py tools/gen-app-data.py && bash -n tools/sync-shared.sh
+      - name: Data generators run against the pinned squirrel-lang-data
+        run: python3 tools/gen-app-data.py --self-check
