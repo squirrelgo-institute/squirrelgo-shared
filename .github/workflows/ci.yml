@@ -1,0 +1,19 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Shared scripts parse
+        run: for f in *.js; do node --check "$f"; done
+      - name: Tools parse
+        run: python3 -m py_compile tools/strokecheck/strokecheck.py tools/strokegen/strokegen.py && bash -n tools/sync-shared.sh

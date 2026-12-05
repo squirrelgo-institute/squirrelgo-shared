@@ -1,0 +1,17 @@
+{
+ "syriac": {
+  "ܐ": "coverage 0.371; precision 0.727",
+  "ܒ": "coverage 0.486; precision 0.842",
+  "ܓ": "coverage 0.483; precision 0.539",
+  "ܕ": "coverage 0.462; precision 0.475",
+  "ܗ": "coverage 0.365; precision 0.636",
+  "ܛ": "coverage 0.469; precision 0.654",
+  "ܟ": "coverage 0.405; precision 0.359",
+  "ܠ": "coverage 0.559",
+  "ܡ": "coverage 0.686",
+  "ܥ": "coverage 0.519; precision 0.72",
+  "ܦ": "coverage 0.684",
+  "ܩ": "coverage 0.623; precision 0.837",
+  "ܪ": "coverage 0.385; precision 0.636"
+ }
+}
