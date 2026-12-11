@@ -19,7 +19,7 @@
 (() => {
   // APKs come from the platform's GitHub Releases. tag "latest" means the newest
   // published release; any other tag pins that release.
-  const RELEASES = "https://github.com/squirelworks/LanguageStudentDesk/releases/";
+  const RELEASES = "https://github.com/squirrelgo-institute/LanguageStudentDesk/releases/";
   const apkUrl = (a) => a.tag === "latest" ? RELEASES + "latest/download/" + a.apk
                                            : RELEASES + "download/" + a.tag + "/" + a.apk;
   const APPS = [
